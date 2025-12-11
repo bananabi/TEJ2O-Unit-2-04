@@ -1,8 +1,12 @@
 /* Copyright (c) 2020 MTHS All rights reserved
  *
- * Created by: XXX
- * Created on: Sep 2020
- * This program ...
+ * Created by: Arthur
+ * Created on: dec 2025
+ * This program shows the temperature
 */
 
-basic.showString('Hello, World!')
+basic.forever(function () {
+    let temp = input.temperature()
+    basic.showNumber(temp)
+    basic.pause(1000)
+})
