@@ -10,3 +10,4 @@ basic.forever(function () {
     basic.showNumber(temp)
     basic.pause(1000)
 })
+
